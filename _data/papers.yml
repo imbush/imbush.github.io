@@ -1,4 +1,10 @@
 # Newest first. Occurrences of site.author_name are bolded automatically.
+# An asterisk after a name marks equal contribution (footnote is in index.html).
+- title: "Dynamics of the Arabidopsis root system responses to nitrate heterogeneity"
+  authors: "Cannelle Armengaud*, Cici Xingyu Zheng*, Inle Bush, Amandine Crabos, Virginia Protto, Romain Fernandez, Philippe Nacry, Thibaut Perez, Benoît Lacombe, Fanchon Divol, Esther Izquierdo-Alegre, Gabriel Krouk, Saket Navlakha, Sandrine Ruffel"
+  venue: "In submission"
+  year: 2027
+
 - title: "In vivo optogenetic manipulations of endogenous proteins reveal spatiotemporal roles of microtubule and kinesin in dendrite patterning"
   authors: "Yineng Xu, Bei Wang, Inle Bush, Harriet A. J. Saunders, Jill Wildonger, Chun Han"
   venue: "Science Advances 10(35), eadp0138"

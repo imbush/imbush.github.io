@@ -1,0 +1,20 @@
+<ol class="papers">
+  {%- for paper in include.entries %}
+  <li class="paper">
+    <p class="paper__title">
+      {%- if paper.links and paper.links.first -%}
+        <a href="{{ paper.links.first.url }}">{{ paper.title }}</a>
+      {%- else -%}
+        {{ paper.title }}
+      {%- endif -%}
+    </p>
+    <p class="paper__authors">{{ paper.authors | replace: site.author_name, '<strong>Inle Bush</strong>' }}</p>
+    <p class="paper__venue">{{ paper.venue }}{% if paper.venue and paper.year %}, {% endif %}{{ paper.year }}</p>
+    {%- if paper.links %}
+    <p class="paper__links">
+      {%- for link in paper.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% endfor -%}
+    </p>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ol>

@@ -6,10 +6,11 @@ Personal site for Inle Bush — a small, hand-rolled Jekyll site.
 
 | Path                     | What it is                                                    |
 | ------------------------ | ------------------------------------------------------------- |
-| `index.html`               | Landing page: bio, link row, and the papers list               |
+| `index.html`               | Landing page: bio, link row, papers, and posters               |
 | `calendar.html`          | `/calendar/` — the embedded Boston event calendars            |
 | `_data/calendars.yml`    | The calendars that page embeds — add or reorder here          |
 | `_data/papers.yml`       | Publications — add new ones here, newest first                |
+| `_data/posters.yml`     | Posters — same format as papers                               |
 | `_layouts/default.html`  | The only layout (head, `<main>`, footer)                      |
 | `assets/css/main.css`    | The only stylesheet (light only — see below)                  |
 | `_config.yml`            | Name, email, and the URLs used by the link row                |
@@ -29,7 +30,9 @@ Append an entry to the top of `_data/papers.yml`:
 ```
 
 `Inle Bush` is bolded automatically wherever it appears in `authors`, and the
-first link is used for the title's hyperlink.
+first link is used for the title's hyperlink. Put `*` after a name to mark equal
+contribution; the footnote is at the bottom of `index.html`. Posters work the same way in
+`_data/posters.yml`.
 
 ## Running locally
 

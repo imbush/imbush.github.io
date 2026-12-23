@@ -1,0 +1,8 @@
+# Newest first. Same format as papers.yml.
+- title: "Emergence of integrator networks without sensory supervision"
+  authors: "Inle Bush*, Nathan Wu*"
+  venue: "Cosyne"
+  year: 2027
+  links:
+    - name: abstract
+      url: /assets/pdf/integrator_network_dev_2027.pdf

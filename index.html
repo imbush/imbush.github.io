@@ -40,9 +40,14 @@ schema: |
     <!-- Bio. Edit the prose right here. -->
     <div class="bio">
       <p>
-        I'm a PhD student in the
-        <a href="https://pinphd.hms.harvard.edu/">Program in Neuroscience</a> at Harvard,
-        supported by the NSF GRFP. I received my B.A. in Computer Science, Biology, &amp;
+        I'm a PhD student in
+        <a href="https://pinphd.hms.harvard.edu/">neuroscience</a> at Harvard and student
+        researcher at Google Research. My research is advised by
+        <a href="https://greenlab.mgh.harvard.edu/">Jonathan Green</a> and
+        <a href="https://fietelab.mit.edu/">Ila Fiete</a> and supported by the NSF GRFP.
+      </p>
+      <p>
+        I received my B.A. in Computer Science, Biology, &amp;
         Mathematics from Cornell University. Previously, I worked in the lab of
         <a href="https://han.wicmb.cornell.edu/">Chun Han</a>, studying dendritic development
         and structural plasticity, the lab of
@@ -61,25 +66,12 @@ schema: |
   <li><a href="{{ '/calendar/' | relative_url }}">boston event calendars</a></li>
 </ul>
 
+<h2>posters</h2>
+
+{% include publications.html entries=site.data.posters %}
+
 <h2>papers</h2>
 
-<ol class="papers">
-  {%- for paper in site.data.papers %}
-  <li class="paper">
-    <p class="paper__title">
-      {%- if paper.links and paper.links.first -%}
-        <a href="{{ paper.links.first.url }}">{{ paper.title }}</a>
-      {%- else -%}
-        {{ paper.title }}
-      {%- endif -%}
-    </p>
-    <p class="paper__authors">{{ paper.authors | replace: site.author_name, '<strong>Inle Bush</strong>' }}</p>
-    <p class="paper__venue">{{ paper.venue }}{% if paper.venue and paper.year %}, {% endif %}{{ paper.year }}</p>
-    {%- if paper.links %}
-    <p class="paper__links">
-      {%- for link in paper.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% endfor -%}
-    </p>
-    {%- endif %}
-  </li>
-  {%- endfor %}
-</ol>
+{% include publications.html entries=site.data.papers %}
+
+<p class="papers__note">* equal contribution</p>
